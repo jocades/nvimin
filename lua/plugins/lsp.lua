@@ -69,7 +69,8 @@ return {
       -- Nim
       nim_langserver = {},
       -- TypeScript
-      tsgo = {},
+      -- tsgo = {},
+      tsc = {},
       -- Tailwind CSS
       tailwindcss = {},
       -- Python

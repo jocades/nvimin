@@ -1,3 +1,14 @@
+-- local function move(k, d)
+--   return function()
+--     local win = vim.api.nvim_get_current_win()
+--     vim.print(k, d)
+--     vim.cmd.wincmd(k)
+--     if win == vim.api.nvim_get_current_win() then
+--       vim.fn.system({ "wezterm", "cli", "activate-pane-direction", d })
+--     end
+--   end
+-- end
+
 return {
   n = {
     -- Buffers
@@ -10,6 +21,10 @@ return {
     ["<leader>ss"] = { vim.cmd.vsplit, "Vertical split" },
     ["<leader>sh"] = { vim.cmd.split, "Horizontal split" },
     ["<leader>z"] = { vim.cmd.close, "Close window" },
+    -- ["<C-h>"] = { move("h", "Left") },
+    -- ["<C-j>"] = { move("j", "Down") },
+    -- ["<C-k>"] = { move("k", "Up") },
+    -- ["<C-l>"] = { move("l", "Right") },
 
     -- Toggle
     ["<esc>"] = { jvim.toggle.hlsearch, "Toggle hlsearch" },
