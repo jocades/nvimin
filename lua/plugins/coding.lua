@@ -74,4 +74,47 @@ return {
       },
     },
   },
+
+  -- {
+  --   "milanglacier/minuet-ai.nvim",
+  --   main = "minuet",
+  --   opts = {
+  --     virtualtext = {
+  --       auto_trigger_ft = { "*" },
+  --       keymap = {
+  --         -- accept whole completion
+  --         accept = "<C-y>",
+  --         -- accept one line
+  --         accept_line = "<C-l>",
+  --         -- accept n lines (prompts for number)
+  --         -- e.g. "A-z 2 CR" will accept 2 lines
+  --         accept_n_lines = "<C-z>",
+  --         -- Cycle to prev completion item, or manually invoke completion
+  --         prev = "<C-[>",
+  --         -- Cycle to next completion item, or manually invoke completion
+  --         next = "<C-]>",
+  --         dismiss = "<C-e>",
+  --       },
+  --     },
+  --     provider = "openai_fim_compatible",
+  --     n_completions = 1,
+  --     -- context_window = 4096, -- M2 Pro handles larger file context smoothly
+  --     context_window = 4096, -- M2 Pro handles larger file context smoothly
+  --     -- throttle = 250, -- Wait 250ms after typing before requesting
+  --     -- debounce = 150,
+  --     provider_options = {
+  --       openai_fim_compatible = {
+  --         api_key = "TERM",
+  --         name = "Ollama",
+  --         end_point = "http://localhost:11434/v1/completions",
+  --         model = "qwen2.5-coder:7b",
+  --         optional = {
+  --           max_tokens = 56,
+  --           top_p = 0.9,
+  --           num_ctx = 2048, -- Keeps Ollama's KV cache small and fast
+  --         },
+  --       },
+  --     },
+  --   },
+  -- },
 }

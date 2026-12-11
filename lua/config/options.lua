@@ -67,3 +67,7 @@ end
 vim.schedule(function()
   vim.opt.clipboard = "unnamedplus"
 end)
+
+vim.filetype.add({
+  bc = "bc",
+})

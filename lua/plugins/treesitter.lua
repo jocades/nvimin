@@ -33,6 +33,8 @@ return {
         "svelte",
         "swift",
         "odin",
+        "nim",
+        "zig",
       }
 
       require("nvim-treesitter").install(langs)

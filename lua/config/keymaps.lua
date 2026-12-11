@@ -1,14 +1,3 @@
--- local function move(k, d)
---   return function()
---     local win = vim.api.nvim_get_current_win()
---     vim.print(k, d)
---     vim.cmd.wincmd(k)
---     if win == vim.api.nvim_get_current_win() then
---       vim.fn.system({ "wezterm", "cli", "activate-pane-direction", d })
---     end
---   end
--- end
-
 return {
   n = {
     -- Buffers
